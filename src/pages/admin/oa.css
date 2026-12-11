@@ -1,0 +1,51 @@
+/* Data analytics OA practice page. Builds on study.css: same tabs, cards and labels. */
+
+.oa-sections { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 12px; }
+.admin .oa-sections button { font-size: 13px; padding: 3px 10px; border-radius: 99px; background: none; color: var(--a-muted); }
+.admin .oa-sections button.active { background: var(--a-accent-soft); border-color: transparent; color: var(--a-accent); font-weight: 600; }
+
+.oa-timer { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.oa-clock { font-size: 20px; font-weight: 700; min-width: 70px; }
+.oa-clock.low { color: var(--a-warn); }
+.oa-clock.done { color: var(--a-danger); }
+
+.oa-list { display: grid; gap: 12px; }
+.oa-q { display: grid; gap: 10px; padding: 14px 16px; scroll-margin-top: 110px; }
+.oa-q > * { margin: 0; }
+.oa-q-head { display: flex; align-items: center; gap: 10px; }
+.oa-prompt { font-weight: 600; max-width: 72ch; }
+
+.oa-data { margin: 0; display: grid; gap: 6px; }
+.oa-data figcaption { font-weight: 600; color: var(--a-muted); }
+.oa-data p { margin: 0; }
+.oa-data td.num { text-align: right; }
+.oa-data .study-table th, .oa-data .study-table td { padding: 5px 10px; font-size: 13.5px; }
+
+.oa-bars { display: grid; gap: 5px; max-width: 520px; }
+.oa-bar-row { display: grid; grid-template-columns: 100px 1fr 44px; align-items: center; gap: 8px; }
+.oa-bar-track { height: 16px; background: var(--a-bg); border-radius: 3px; overflow: hidden; }
+.oa-bar { display: block; height: 100%; background: var(--a-accent); border-radius: 3px; }
+.oa-bar-val { text-align: right; }
+
+.oa-choices { display: grid; gap: 6px; }
+.admin label.oa-choice { display: flex; align-items: flex-start; gap: 8px; padding: 8px 10px; border: 1px solid var(--a-line); border-radius: 8px; cursor: pointer; text-transform: none; letter-spacing: normal; font-weight: 400; font-size: 14.5px; color: inherit; margin: 0; }
+.admin label.oa-choice > input { margin: 3px 0 0; accent-color: var(--a-accent); flex: none; }
+.oa-choice.picked { border-color: var(--a-accent); }
+.oa-choice.right { border-color: var(--a-ok); background: #e6f4ea; }
+.oa-choice.wrong { border-color: var(--a-danger); background: #fce8e6; }
+.oa-letter { font-weight: 700; color: var(--a-muted); flex: none; width: 14px; }
+.oa-choice-code { flex: 1; min-width: 0; padding: 8px; white-space: pre; }
+
+.oa-num { display: flex; align-items: center; gap: 8px; }
+.admin .oa-num input:not([type=checkbox]) { width: 160px; font-size: 15px; }
+.oa-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.oa-working { border-top: 1px solid var(--a-line); padding-top: 10px; }
+.oa-working ol { margin: 0; padding-left: 20px; display: grid; gap: 3px; max-width: 72ch; }
+.oa-trap { border-left: 3px solid var(--a-warn); padding-left: 10px; max-width: 72ch; }
+
+.oa-cheat-k { width: 34%; }
+.admin code.oa-inline { background: none; padding: 0; font-size: 13px; white-space: normal; }
+
+@media (max-width: 700px) {
+  .oa-bar-row { grid-template-columns: 80px 1fr 40px; }
+}

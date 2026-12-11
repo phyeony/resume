@@ -12,6 +12,7 @@ import { CoursesPage } from './CoursesPage';
 import { EventsPage } from './EventsPage';
 import { InterviewPage } from './InterviewPage';
 import { LeadsPage } from './LeadsPage';
+import { OaPage } from './OaPage';
 import { OpeningsPage } from './OpeningsPage';
 import { currentStage, isClosed, waitingDays } from '../../applications/model';
 import { LinksPage } from './LinksPage';
@@ -166,6 +167,7 @@ function OwnerArea({ user }: { user: SessionUser }) {
             <NavLink to="/admin/profile">Profile</NavLink>
             <NavLink to="/admin/study">Study</NavLink>
             <NavLink to="/admin/interview">Interview</NavLink>
+            <NavLink to="/admin/oa">OA prep</NavLink>
             <NavLink to="/admin/courses">Courses</NavLink>
           </nav>
         )}
@@ -205,6 +207,7 @@ function OwnerArea({ user }: { user: SessionUser }) {
             <Route path="profile" element={<ProfilePage />} />
             <Route path="study" element={<StudyPage />} />
             <Route path="interview" element={<InterviewPage />} />
+            <Route path="oa" element={<OaPage />} />
             <Route path="courses" element={<CoursesPage />} />
             <Route path="*" element={<Navigate to="versions" replace />} />
           </Routes>

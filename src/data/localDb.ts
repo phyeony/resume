@@ -4,6 +4,7 @@
 import type { CoursePlan } from '../courses/catalog';
 import type { StudyProgress } from '../study/patterns';
 import type { InterviewProgress } from '../interview/prep';
+import type { OaProgress } from '../oa/daa';
 import type { Application, ApplicationAnswers, CompanyInfo, FeedSettings, Lead, Library, MailUpdate, Posting, Profile, PublicDoc, ShareLink, StoredPdf, Version, ViewRecord } from '../model/types';
 
 export interface LocalDb {
@@ -21,6 +22,7 @@ export interface LocalDb {
   transcript?: StoredPdf;
   study?: StudyProgress;
   interview?: InterviewProgress;
+  oa?: OaProgress;
   courses?: CoursePlan;
   companies: Record<string, CompanyInfo>;
   mail: Record<string, MailUpdate>;
